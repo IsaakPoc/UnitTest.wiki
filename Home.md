@@ -54,6 +54,7 @@ EntitySet: ContentRepositoryDefinitions
 
 ```
 EntityType: DefinitionBaseEntity
+```
 
 | Name | Type | Nullable | Key |
 | - | - | - | - |
