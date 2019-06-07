@@ -5,6 +5,7 @@
 ```
 EntityType: LocationEntity
 EntitySet: Locations
+
 ```
 
 | Name | Type | Nullable | Key |
@@ -19,6 +20,7 @@ EntitySet: Locations
 ```
 EntityType: ContentRepositoryDefinitionEntity
 EntitySet: ContentRepositoryDefinitions
+
 ```
 
 | Name | Type | Nullable | Key |
@@ -53,7 +55,8 @@ EntitySet: ContentRepositoryDefinitions
 ### EntitySet Definition
 
 ```
-EntityType: DefinitionBaseEntity```
+EntityType: DefinitionBaseEntity
+```
 
 | Name | Type | Nullable | Key |
 | - | - | - | - |
@@ -70,6 +73,7 @@ EntityType: DefinitionBaseEntity```
 ```
 EntityType: AttributeReferenceEntity
 EntitySet: RecordDefinitions
+
 ```
 
 | Name | Type | Nullable | Key |
@@ -83,6 +87,7 @@ EntitySet: RecordDefinitions
 ```
 EntityType: RecordAttributeReferenceEntity
 EntitySet: RecordDefinitions
+
 ```
 
 No properties
@@ -93,6 +98,7 @@ No properties
 ```
 EntityType: DocumentAttributeReferenceEntity
 EntitySet: DocumentDefinitions
+
 ```
 
 No properties
@@ -103,6 +109,7 @@ No properties
 ```
 EntityType: RecordDefinitionEntity
 EntitySet: RecordDefinitions
+
 ```
 
 | Name | Type | Nullable | Key |
@@ -113,7 +120,8 @@ EntitySet: RecordDefinitions
 ### EntitySet Definition
 
 ```
-EntityType: EntityTypeDefinitionEntity_x0060_1_x005B_DoxisPlugin.Entities.Definitions.RecordAttributeReferenceEntity_x005D_```
+EntityType: EntityTypeDefinitionEntity_x0060_1_x005B_DoxisPlugin.Entities.Definitions.RecordAttributeReferenceEntity_x005D_
+```
 
 | Name | Type | Nullable | Key |
 | - | - | - | - |
@@ -145,6 +153,7 @@ EntityType: EntityTypeDefinitionEntity_x0060_1_x005B_DoxisPlugin.Entities.Defini
 ```
 EntityType: DocumentDefinitionEntity
 EntitySet: DocumentDefinitions
+
 ```
 
 | Name | Type | Nullable | Key |
@@ -158,7 +167,8 @@ EntitySet: DocumentDefinitions
 ### EntitySet Definition
 
 ```
-EntityType: EntityTypeDefinitionEntity_x0060_1_x005B_DoxisPlugin.Entities.Definitions.DocumentAttributeReferenceEntity_x005D_```
+EntityType: EntityTypeDefinitionEntity_x0060_1_x005B_DoxisPlugin.Entities.Definitions.DocumentAttributeReferenceEntity_x005D_
+```
 
 | Name | Type | Nullable | Key |
 | - | - | - | - |
@@ -190,6 +200,7 @@ EntityType: EntityTypeDefinitionEntity_x0060_1_x005B_DoxisPlugin.Entities.Defini
 ```
 EntityType: StructureDefinitonEntity
 EntitySet: StructureDefinitons
+
 ```
 
 | Name | Type | Nullable | Key |
@@ -203,6 +214,7 @@ EntitySet: StructureDefinitons
 ```
 EntityType: StructureDefinitonVersionEntity
 EntitySet: StructureVersionDefinitons
+
 ```
 
 | Name | Type | Nullable | Key |
@@ -225,6 +237,7 @@ EntitySet: StructureVersionDefinitons
 ```
 EntityType: FolderNodeEntity
 EntitySet: FolderNodes
+
 ```
 
 | Name | Type | Nullable | Key |
@@ -232,4 +245,4 @@ EntitySet: FolderNodes
 | nodeMetaType | Edm.String | true | False |
 | folderNodeTypeUUID | Edm.String | true | False |
 ---
-`06/07/2019 11:31:09: Generated on DESKTOP-68BI5MR`
+`06/07/2019 11:32:28: Generated on DESKTOP-68BI5MR`
