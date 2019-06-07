@@ -1,9 +1,11 @@
 ---
 
-### EntitySet Definition
+### Locations - EntitySet Definition
 
 ```
 EntityType: LocationEntity
+EntitySet: Locations
+```
 
 | Name | Type | Nullable | Key |
 | - | - | - | - |
@@ -12,11 +14,11 @@ EntityType: LocationEntity
 | ClientName | Edm.String | true | False |
 ---
 
-### DefinitionBaseEntity - EntitySet Definition
+### ContentRepositoryDefinitions - EntitySet Definition
 
 ```
 EntityType: ContentRepositoryDefinitionEntity
-EntitySet: DefinitionBaseEntity
+EntitySet: ContentRepositoryDefinitions
 ```
 
 | Name | Type | Nullable | Key |
@@ -63,11 +65,11 @@ EntityType: DefinitionBaseEntity
 | ownerId | Edm.String | true | False |
 ---
 
-### AttributeEntity - EntitySet Definition
+### RecordDefinitions - EntitySet Definition
 
 ```
 EntityType: AttributeReferenceEntity
-EntitySet: AttributeEntity
+EntitySet: RecordDefinitions
 ```
 
 | Name | Type | Nullable | Key |
@@ -76,31 +78,31 @@ EntitySet: AttributeEntity
 | readonly | Edm.Boolean | false | False |
 ---
 
-### AttributeReferenceEntity - EntitySet Definition
+### RecordDefinitions - EntitySet Definition
 
 ```
 EntityType: RecordAttributeReferenceEntity
-EntitySet: AttributeReferenceEntity
+EntitySet: RecordDefinitions
 ```
 
 No properties
 ---
 
-### AttributeReferenceEntity - EntitySet Definition
+### DocumentDefinitions - EntitySet Definition
 
 ```
 EntityType: DocumentAttributeReferenceEntity
-EntitySet: AttributeReferenceEntity
+EntitySet: DocumentDefinitions
 ```
 
 No properties
 ---
 
-### RecordAttributeReferenceEntity_x005D_ - EntitySet Definition
+### RecordDefinitions - EntitySet Definition
 
 ```
 EntityType: RecordDefinitionEntity
-EntitySet: RecordAttributeReferenceEntity_x005D_
+EntitySet: RecordDefinitions
 ```
 
 | Name | Type | Nullable | Key |
@@ -108,12 +110,10 @@ EntitySet: RecordAttributeReferenceEntity_x005D_
 | compoundStructureDefinitionUUID | Edm.String | true | False |
 ---
 
-### DefinitionBaseEntity - EntitySet Definition
+### EntitySet Definition
 
 ```
 EntityType: EntityTypeDefinitionEntity_x0060_1_x005B_DoxisPlugin.Entities.Definitions.RecordAttributeReferenceEntity_x005D_
-EntitySet: DefinitionBaseEntity
-```
 
 | Name | Type | Nullable | Key |
 | - | - | - | - |
@@ -140,11 +140,11 @@ EntitySet: DefinitionBaseEntity
 | userIdForInformationObjectOwner | Edm.String | true | False |
 ---
 
-### DocumentAttributeReferenceEntity_x005D_ - EntitySet Definition
+### DocumentDefinitions - EntitySet Definition
 
 ```
 EntityType: DocumentDefinitionEntity
-EntitySet: DocumentAttributeReferenceEntity_x005D_
+EntitySet: DocumentDefinitions
 ```
 
 | Name | Type | Nullable | Key |
@@ -155,12 +155,10 @@ EntitySet: DocumentAttributeReferenceEntity_x005D_
 | mixedMimetypeModeSpecified | Edm.Boolean | false | False |
 ---
 
-### DefinitionBaseEntity - EntitySet Definition
+### EntitySet Definition
 
 ```
 EntityType: EntityTypeDefinitionEntity_x0060_1_x005B_DoxisPlugin.Entities.Definitions.DocumentAttributeReferenceEntity_x005D_
-EntitySet: DefinitionBaseEntity
-```
 
 | Name | Type | Nullable | Key |
 | - | - | - | - |
@@ -187,11 +185,11 @@ EntitySet: DefinitionBaseEntity
 | userIdForInformationObjectOwner | Edm.String | true | False |
 ---
 
-### DefinitionBaseEntity - EntitySet Definition
+### StructureDefinitons - EntitySet Definition
 
 ```
 EntityType: StructureDefinitonEntity
-EntitySet: DefinitionBaseEntity
+EntitySet: StructureDefinitons
 ```
 
 | Name | Type | Nullable | Key |
@@ -200,11 +198,11 @@ EntitySet: DefinitionBaseEntity
 | compoundSchemaMetaTypeSpecified | Edm.Boolean | false | False |
 ---
 
-### DefinitionBaseEntity - EntitySet Definition
+### StructureVersionDefinitons - EntitySet Definition
 
 ```
 EntityType: StructureDefinitonVersionEntity
-EntitySet: DefinitionBaseEntity
+EntitySet: StructureVersionDefinitons
 ```
 
 | Name | Type | Nullable | Key |
@@ -222,11 +220,11 @@ EntitySet: DefinitionBaseEntity
 | versionNumber | Edm.String | true | False |
 ---
 
-### DefinitionBaseEntity - EntitySet Definition
+### FolderNodes - EntitySet Definition
 
 ```
 EntityType: FolderNodeEntity
-EntitySet: DefinitionBaseEntity
+EntitySet: FolderNodes
 ```
 
 | Name | Type | Nullable | Key |
@@ -234,150 +232,4 @@ EntitySet: DefinitionBaseEntity
 | nodeMetaType | Edm.String | true | False |
 | folderNodeTypeUUID | Edm.String | true | False |
 ---
-
-### EntitySet Definition
-
-```
-EntityType: AttributeEntity
-
-| Name | Type | Nullable | Key |
-| - | - | - | - |
-| UUID | Edm.String | false | **True** |
-| additionalItemType | Edm.String | true | False |
-| additionalItemTypeSpecified | Edm.Boolean | false | False |
-| attributeAuditRelevance | Edm.String | true | False |
-| attributeAuditRelevanceSpecified | Edm.Boolean | false | False |
-| attributeDataType | Edm.String | true | False |
-| attributeDataTypeSpecified | Edm.Boolean | false | False |
-| attributeScope | Edm.String | true | False |
-| attributeScopeSpecified | Edm.Boolean | false | False |
-| defaultValue | Edm.String | true | False |
-| formatString | Edm.String | true | False |
-| fulltextUsage | Edm.String | true | False |
-| fulltextUsageSpecified | Edm.Boolean | false | False |
-| length | Edm.Int32 | false | False |
-| multivalueType | Edm.String | true | False |
-| multivalueTypeSpecified | Edm.Boolean | false | False |
-| protectionLevel | Edm.String | true | False |
-| protectionLevelSpecified | Edm.Boolean | false | False |
-| shortName | Edm.String | true | False |
-| name | Edm.String | true | False |
-| valueType | Edm.String | true | False |
----
-
-### RecordEntity - EntitySet Definition
-
-```
-EntityType: ProductRecordClassEntity
-EntitySet: RecordEntity
-```
-
-No properties
----
-
-### DoxisBaseEntity - EntitySet Definition
-
-```
-EntityType: RecordEntity
-EntitySet: DoxisBaseEntity
-```
-
-| Name | Type | Nullable | Key |
-| - | - | - | - |
-| CadCategory | Edm.String | true | False |
-| CadSpecification | Edm.String | true | False |
-| CadEntityMasterId | Edm.Int64 | false | False |
-| CadEntityId | Edm.Int64 | false | False |
-| CadDateModified | Edm.String | true | False |
-| CadSpecificationGerman | Edm.String | true | False |
-| CadRevision | Edm.String | true | False |
-| CadPartNumber | Edm.String | true | False |
-| CadTitle | Edm.String | true | False |
-| CadTitleGerman | Edm.String | true | False |
-| CadMaterial | Edm.String | true | False |
-| CadIdentNumber | Edm.String | true | False |
-| CadDescription | Edm.String | true | False |
-| CadFileName | Edm.String | true | False |
-| CadState | Edm.String | true | False |
-| cadReferenceNumber | Edm.String | true | False |
-| FolderNodeUuid | Edm.String | true | False |
----
-
-### EntitySet Definition
-
-```
-EntityType: DoxisBaseEntity
-
-| Name | Type | Nullable | Key |
-| - | - | - | - |
-| UUID | Edm.String | false | **True** |
-| ClassUuid | Edm.String | true | False |
----
-
-### DocumentEntity - EntitySet Definition
-
-```
-EntityType: ProductDocClassEntity
-EntitySet: DocumentEntity
-```
-
-No properties
----
-
-### DoxisBaseStreamableEntity - EntitySet Definition
-
-```
-EntityType: DocumentEntity
-EntitySet: DoxisBaseStreamableEntity
-```
-
-| Name | Type | Nullable | Key |
-| - | - | - | - |
-| CadEntityMasterId | Edm.Int64 | false | False |
-| CadEntityId | Edm.Int64 | false | False |
-| CadCategory | Edm.String | true | False |
-| CadState | Edm.String | true | False |
-| CadRevision | Edm.String | true | False |
-| CadTitle | Edm.String | true | False |
-| CadTitleGerman | Edm.String | true | False |
-| CadDateModified | Edm.String | true | False |
-| CadMaterial | Edm.String | true | False |
-| CadIdentNumber | Edm.String | true | False |
-| CadDescription | Edm.String | true | False |
-| CadSpecification | Edm.String | true | False |
-| CadSpecificationGerman | Edm.String | true | False |
-| CadFileName | Edm.String | true | False |
-| customerOrderNo | Edm.String | true | False |
-| inquiryNo | Edm.String | true | False |
-| orderNo | Edm.String | true | False |
-| offerNo | Edm.String | true | False |
-| CadPartNumber | Edm.String | true | False |
-| cadReferenceNumber | Edm.String | true | False |
-| cadOrigin | Edm.String | true | False |
-| RecordUuid | Edm.String | true | False |
-| clientName | Edm.String | true | False |
-| documentType | Edm.String | true | False |
----
-
-### EntitySet Definition
-
-```
-EntityType: DoxisBaseStreamableEntity
-
-| Name | Type | Nullable | Key |
-| - | - | - | - |
-| UUID | Edm.String | false | **True** |
-| ClassUuid | Edm.String | true | False |
-| FileName | Edm.String | true | False |
----
-
-### DocumentEntity - EntitySet Definition
-
-```
-EntityType: ProductStandardDocClass
-EntitySet: DocumentEntity
-```
-
-No properties
----
-`06/06/2019 14:31:50: Generated on DESKTOP-68BI5MR`
+`06/07/2019 11:21:03: Generated on DESKTOP-68BI5MR`
