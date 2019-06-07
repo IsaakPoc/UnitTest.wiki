@@ -53,8 +53,7 @@ EntitySet: ContentRepositoryDefinitions
 ### EntitySet Definition
 
 ```
-EntityType: DefinitionBaseEntity
-```
+EntityType: DefinitionBaseEntity```
 
 | Name | Type | Nullable | Key |
 | - | - | - | - |
@@ -114,7 +113,7 @@ EntitySet: RecordDefinitions
 ### EntitySet Definition
 
 ```
-EntityType: EntityTypeDefinitionEntity_x0060_1_x005B_DoxisPlugin.Entities.Definitions.RecordAttributeReferenceEntity_x005D_
+EntityType: EntityTypeDefinitionEntity_x0060_1_x005B_DoxisPlugin.Entities.Definitions.RecordAttributeReferenceEntity_x005D_```
 
 | Name | Type | Nullable | Key |
 | - | - | - | - |
@@ -159,7 +158,7 @@ EntitySet: DocumentDefinitions
 ### EntitySet Definition
 
 ```
-EntityType: EntityTypeDefinitionEntity_x0060_1_x005B_DoxisPlugin.Entities.Definitions.DocumentAttributeReferenceEntity_x005D_
+EntityType: EntityTypeDefinitionEntity_x0060_1_x005B_DoxisPlugin.Entities.Definitions.DocumentAttributeReferenceEntity_x005D_```
 
 | Name | Type | Nullable | Key |
 | - | - | - | - |
@@ -233,4 +232,4 @@ EntitySet: FolderNodes
 | nodeMetaType | Edm.String | true | False |
 | folderNodeTypeUUID | Edm.String | true | False |
 ---
-`06/07/2019 11:21:03: Generated on DESKTOP-68BI5MR`
+`06/07/2019 11:31:09: Generated on DESKTOP-68BI5MR`
