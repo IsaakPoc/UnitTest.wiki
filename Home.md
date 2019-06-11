@@ -52,12 +52,6 @@ EntitySet: ContentRepositoryDefinitions
 | shortName | Edm.String | true | False |
 ---
 
-### EntitySet Definition
-
-```
-EntityType: DefinitionBaseEntity
-```
-
 | Name | Type | Nullable | Key |
 | - | - | - | - |
 | UUID | Edm.String | false | **True** |
@@ -117,12 +111,6 @@ EntitySet: RecordDefinitions
 | compoundStructureDefinitionUUID | Edm.String | true | False |
 ---
 
-### EntitySet Definition
-
-```
-EntityType: EntityTypeDefinitionEntity_x0060_1_x005B_DoxisPlugin.Entities.Definitions.RecordAttributeReferenceEntity_x005D_
-```
-
 | Name | Type | Nullable | Key |
 | - | - | - | - |
 | allowedTargetObjectTypeUUIDs | Edm.String | true | False |
@@ -163,12 +151,6 @@ EntitySet: DocumentDefinitions
 | mixedMimetypeMode | Edm.String | true | False |
 | mixedMimetypeModeSpecified | Edm.Boolean | false | False |
 ---
-
-### EntitySet Definition
-
-```
-EntityType: EntityTypeDefinitionEntity_x0060_1_x005B_DoxisPlugin.Entities.Definitions.DocumentAttributeReferenceEntity_x005D_
-```
 
 | Name | Type | Nullable | Key |
 | - | - | - | - |
@@ -245,4 +227,4 @@ EntitySet: FolderNodes
 | nodeMetaType | Edm.String | true | False |
 | folderNodeTypeUUID | Edm.String | true | False |
 ---
-`06/11/2019 08:26:37: Generated on DESKTOP-68BI5MR`
+`06/11/2019 08:31:12: Generated on DESKTOP-68BI5MR`
