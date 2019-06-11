@@ -173,4 +173,4 @@ EntitySet: FolderNodes
 | nodeMetaType | Edm.String | true | False |
 | folderNodeTypeUUID | Edm.String | true | False |
 ---
-`06/11/2019 08:32:49: Generated on DESKTOP-68BI5MR`
+`06/11/2019 08:41:39: Generated on DESKTOP-68BI5MR`
