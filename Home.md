@@ -52,14 +52,6 @@ EntitySet: ContentRepositoryDefinitions
 | shortName | Edm.String | true | False |
 ---
 
-| Name | Type | Nullable | Key |
-| - | - | - | - |
-| UUID | Edm.String | false | **True** |
-| modificationDate | Edm.DateTime | false | False |
-| modificationDateSpecified | Edm.Boolean | false | False |
-| name | Edm.String | true | False |
-| namespaceId | Edm.String | true | False |
-| ownerId | Edm.String | true | False |
 ---
 
 ### RecordDefinitions - EntitySet Definition
@@ -111,29 +103,6 @@ EntitySet: RecordDefinitions
 | compoundStructureDefinitionUUID | Edm.String | true | False |
 ---
 
-| Name | Type | Nullable | Key |
-| - | - | - | - |
-| allowedTargetObjectTypeUUIDs | Edm.String | true | False |
-| allowedTargetRepositorieUUIDs | Edm.String | true | False |
-| associatedPrimaryObjectParentTypeUUID | Edm.String | true | False |
-| atomic | Edm.Boolean | false | False |
-| automaticallyEstablishPrimaryParentConnection | Edm.Boolean | false | False |
-| creatorIsOwner | Edm.Boolean | false | False |
-| defaultContentRepositoryUUID | Edm.String | true | False |
-| final | Edm.Boolean | false | False |
-| inheritedPermissionBehaviour | Edm.String | true | False |
-| inheritedPermissionBehaviourSpecified | Edm.Boolean | false | False |
-| inheritRetentionFromPrimaryParentObject | Edm.String | true | False |
-| inheritRetentionFromPrimaryParentObjectSpecified | Edm.Boolean | false | False |
-| instancesAreVersioned | Edm.Boolean | false | False |
-| minimalLifecycleState | Edm.String | true | False |
-| minimalLifecycleStateSpecified | Edm.Boolean | false | False |
-| parentUUID | Edm.String | true | False |
-| reductionOfMinimalLifecycleStateAllowed | Edm.Boolean | false | False |
-| requiresRelationshipForParent | Edm.Boolean | false | False |
-| schemaMetaType | Edm.String | true | False |
-| schemaMetaTypeSpecified | Edm.Boolean | false | False |
-| userIdForInformationObjectOwner | Edm.String | true | False |
 ---
 
 ### DocumentDefinitions - EntitySet Definition
@@ -152,29 +121,6 @@ EntitySet: DocumentDefinitions
 | mixedMimetypeModeSpecified | Edm.Boolean | false | False |
 ---
 
-| Name | Type | Nullable | Key |
-| - | - | - | - |
-| allowedTargetObjectTypeUUIDs | Edm.String | true | False |
-| allowedTargetRepositorieUUIDs | Edm.String | true | False |
-| associatedPrimaryObjectParentTypeUUID | Edm.String | true | False |
-| atomic | Edm.Boolean | false | False |
-| automaticallyEstablishPrimaryParentConnection | Edm.Boolean | false | False |
-| creatorIsOwner | Edm.Boolean | false | False |
-| defaultContentRepositoryUUID | Edm.String | true | False |
-| final | Edm.Boolean | false | False |
-| inheritedPermissionBehaviour | Edm.String | true | False |
-| inheritedPermissionBehaviourSpecified | Edm.Boolean | false | False |
-| inheritRetentionFromPrimaryParentObject | Edm.String | true | False |
-| inheritRetentionFromPrimaryParentObjectSpecified | Edm.Boolean | false | False |
-| instancesAreVersioned | Edm.Boolean | false | False |
-| minimalLifecycleState | Edm.String | true | False |
-| minimalLifecycleStateSpecified | Edm.Boolean | false | False |
-| parentUUID | Edm.String | true | False |
-| reductionOfMinimalLifecycleStateAllowed | Edm.Boolean | false | False |
-| requiresRelationshipForParent | Edm.Boolean | false | False |
-| schemaMetaType | Edm.String | true | False |
-| schemaMetaTypeSpecified | Edm.Boolean | false | False |
-| userIdForInformationObjectOwner | Edm.String | true | False |
 ---
 
 ### StructureDefinitons - EntitySet Definition
@@ -227,4 +173,4 @@ EntitySet: FolderNodes
 | nodeMetaType | Edm.String | true | False |
 | folderNodeTypeUUID | Edm.String | true | False |
 ---
-`06/11/2019 08:31:12: Generated on DESKTOP-68BI5MR`
+`06/11/2019 08:32:49: Generated on DESKTOP-68BI5MR`
