@@ -173,4 +173,78 @@ EntitySet: FolderNodes
 | nodeMetaType | Edm.String | true | False |
 | folderNodeTypeUUID | Edm.String | true | False |
 ---
-`06/11/2019 08:41:39: Generated on DESKTOP-68BI5MR`
+
+### AttributeDefintions - EntitySet Definition
+
+```
+EntityType: AttributeEntity
+EntitySet: AttributeDefintions
+
+```
+
+| Name | Type | Nullable | Key |
+| - | - | - | - |
+| UUID | Edm.String | false | **True** |
+| additionalItemType | Edm.String | true | False |
+| additionalItemTypeSpecified | Edm.Boolean | false | False |
+| attributeAuditRelevance | Edm.String | true | False |
+| attributeAuditRelevanceSpecified | Edm.Boolean | false | False |
+| attributeDataType | Edm.String | true | False |
+| attributeDataTypeSpecified | Edm.Boolean | false | False |
+| attributeScope | Edm.String | true | False |
+| attributeScopeSpecified | Edm.Boolean | false | False |
+| defaultValue | Edm.String | true | False |
+| formatString | Edm.String | true | False |
+| fulltextUsage | Edm.String | true | False |
+| fulltextUsageSpecified | Edm.Boolean | false | False |
+| length | Edm.Int32 | false | False |
+| multivalueType | Edm.String | true | False |
+| multivalueTypeSpecified | Edm.Boolean | false | False |
+| protectionLevel | Edm.String | true | False |
+| protectionLevelSpecified | Edm.Boolean | false | False |
+| shortName | Edm.String | true | False |
+| name | Edm.String | true | False |
+| valueType | Edm.String | true | False |
+---
+
+### ProductRecordClasses - EntitySet Definition
+
+```
+EntityType: ProductRecordClassEntity
+EntitySet: ProductRecordClasses
+
+```
+
+No properties
+---
+
+---
+
+---
+
+### ProductDocClasses - EntitySet Definition
+
+```
+EntityType: ProductDocClassEntity
+EntitySet: ProductDocClasses
+
+```
+
+No properties
+---
+
+---
+
+---
+
+### ProductStandardDocClasses - EntitySet Definition
+
+```
+EntityType: ProductStandardDocClass
+EntitySet: ProductStandardDocClasses
+
+```
+
+No properties
+---
+`06/11/2019 08:54:33: Generated on DESKTOP-68BI5MR`
